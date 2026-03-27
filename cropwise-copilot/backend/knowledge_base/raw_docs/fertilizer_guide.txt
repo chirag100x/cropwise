@@ -1,0 +1,4 @@
+Fertilizer Schedule
+Basal dose: 50% Nitrogen, 100% Phosphorus, 100% Potassium at sowing.
+Top dressing: 25% Nitrogen at tillering stage.
+Final top dressing: 25% Nitrogen at flowering stage.
